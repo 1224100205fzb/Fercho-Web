@@ -15,3 +15,11 @@
 3. **RF3: Seleccionar** una pista específica para mostrar sus detalles detallados en la sección de control.
 4. **RF4: Editar** la lista de favoritos agregando o quitando canciones mediante una interacción visual directa.
 5. **RF5: Filtrar** el contenido por categorías de género musical (Pop, Rock, etc.) para una navegación organizada.
+
+## Requerimentos No Funcionales (El "Cómo funciona")
+
+1. **RNF1: Rendimiento:** Carga inicial de datos en menos de 2 segundos.
+2. **RNF2: Responsividad:** Interfaz compatible con dispositivos móviles y escritorio.
+3. **RNF3: Usabilidad:** Navegación intuitiva con un máximo de 2 clics por acción.
+4. **RNF4: Disponibilidad:** Persistencia del reproductor durante la navegación (SPA).
+5. **RNF5: Mantenibilidad:** Arquitectura basada en componentes independientes.
